@@ -1,5 +1,6 @@
 package com.example.demo;
 
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
 @Component
@@ -9,10 +10,14 @@ public class OperatingSystem {
 	
 	private String version;
 	
-	public OperatingSystem() {
-		// TODO Auto-generated constructor stub
-	}
 	
+	public OperatingSystem(@Value("${os.name}")String name, @Value("${os.version}")String version) {
+		super();
+		this.name = name;
+		this.version = version;
+	}
+
+
 	public void displayDetails() {
 		System.out.println("Name of OS: " + name);
 		System.out.println("Version: " + version);

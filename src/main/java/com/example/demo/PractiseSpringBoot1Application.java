@@ -14,11 +14,12 @@ public class PractiseSpringBoot1Application {
 		OperatingSystem os = ioc.getBean(OperatingSystem.class);
 		
 		
-		os.setName("Windows");
+		/*os.setName("Windows");
 		os.setVersion("5.46");
 		
 		laptop.setName("VivoBook");
-		laptop.setBrand("Asus");
+		laptop.setBrand("Asus");*/
+		
 		laptop.displayDetail();
 	}
 
